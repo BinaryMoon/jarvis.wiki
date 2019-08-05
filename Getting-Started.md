@@ -25,7 +25,7 @@ If you want to install plugins then I would suggest you start with the [recommen
 
 Jarvis also has a list of [supported plugins](https://github.com/BinaryMoon/jarvis/wiki/Supported-Plugins); which may not be as efficient.
 
-## Editing
+## Editing
 
 If you want to edit Jarvis then the best option is using a [child theme](https://developer.wordpress.org/themes/advanced-topics/child-themes/) for design changes, or a custom theme plugin for code changes.
 
