@@ -1,0 +1,1 @@
+Jarvis comes with a number of page templates. I've described each one below.
