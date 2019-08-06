@@ -17,7 +17,7 @@ Once installed the theme will get automatic updates from the WordPress servers.
 
 ## Setting Up
 
-Jarvis will work fine without any plugins installed. In fact this is recommended. Since Jarvis is designed for speed adding additional plugins can be risky since they may slow your website down. For example Jarvis does not use jQuery, but many plugins do, so it could be introduced by accident. This will add a minimum of 2 file requests and 38kb to the page weight. As such, be careful when adding additional features.
+Jarvis will work fine without any plugins installed. In fact this is recommended. Since Jarvis is designed for speed adding additional plugins can be risky since they may slow your website down. For example Jarvis does not use jQuery, but many plugins do, so it could be introduced by accident. JQuery will add a minimum of 2 file requests and 38kb to the page weight. As such, be careful when adding additional features. Page Builders, and other more complex plugins, will add even more.
 
 All of the theme settings are changed through the WordPress Customizer and have a live preview. There are no settings pages.
 
