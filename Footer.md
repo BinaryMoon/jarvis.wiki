@@ -12,3 +12,13 @@ The tags are a phrase or symbol surrounded by brackets. They will get updated dy
 * __(|)__ - add a gap between items
 * __(privacy)__ - a privacy policy link
 * __(top)__ - a "back to top" link
+
+## Custom Footer Styles
+
+### Center Footer Content
+
+To center the footer content you should add the following line into the _Additional CSS_ section of the customizer. This will center both the footer credits text, and the social links.
+
+```
+footer.site-footer { text-align: center; }
+```
