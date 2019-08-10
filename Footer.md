@@ -1,7 +1,6 @@
 ## Customizer Settings
 
-* __Display Footer Credits__ - Uncheck the box to hide the footer credits.
-* __Credits Content__ - The content that should display in the credits area. The content can contain shorttags that allow you to add more complex functionality to the footer. The footer credits supports the same content (such as html) that can be used in blog posts.
+* __Credits Content__ - The content that should display in the credits area. The content can contain shorttags that allow you to add more complex functionality to the footer. The footer credits supports the same content (such as html) that can be used in blog posts. Leave the box empty to hide the credits content entirely.
 
 ## Footer Credits Shorttags
 
@@ -21,4 +20,13 @@ To center the footer content you should add the following line into the _Additio
 
 ```
 footer.site-footer { text-align: center; }
+```
+
+### Left and Right aligned footer content
+
+To have content that is both left, and right, aligned; you can add some custom html, that makes use of the `alignleft` and `alignright` classes, to the credits content box. For example if you wanted copyright information on the left, and a back to top link on the right you could use the following html.
+
+```
+<div class="alignleft">(privacy)(|)(ptd)</div>
+<div class="alignright">(top)</div>
 ```
