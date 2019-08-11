@@ -1,0 +1,1 @@
+Jarvis includes a number of classes that allow you to customize how blocks look. They are classes that can be added in the 'additional' section of the block settings. They are listed below:
