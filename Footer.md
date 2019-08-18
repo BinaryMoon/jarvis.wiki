@@ -10,7 +10,9 @@ The tags are a phrase or symbol surrounded by brackets. They will get updated dy
 * __(year)__ - the current year. Updates automatically
 * __(|)__ - add a gap between items
 * __(privacy)__ - a privacy policy link
+* __(feed)__ - a link to the site RSS Feed
 * __(top)__ - a "back to top" link
+* __(ptd)__ - the Pro Theme Design credit
 
 ## Custom Footer Styles
 
